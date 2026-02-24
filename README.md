@@ -59,4 +59,3 @@ Gestionnaire EEPROM
 Initialisation des courbes ECC
 
 Gestion LED et bouton
-# systeme-embarqu-Authenticator-mat-riel-AVR
